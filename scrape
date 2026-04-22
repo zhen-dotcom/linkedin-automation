@@ -1,0 +1,7 @@
+# Create Next.js app
+npx create-next-app@latest learnwise-email-agent --typescript
+cd learnwise-email-agent
+
+# Install dependencies
+npm install @anthropic-ai/sdk @supabase/supabase-js
+npm install axios cheerio  # for any scraping utilities
